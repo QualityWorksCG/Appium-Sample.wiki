@@ -74,10 +74,12 @@ mvn test
 
 ## Common Issues
 1. Although the app runs in the iPhone Simulator from Xcode it doesn't run when launched from appium.
-> Make sure that Carthage is installed: `brew install carthage`
+> Make sure that Carthage is installed.
+```
+brew install carthage
+```
 
 2. When running iOS apps through the simulator, ensure that all of the following desired capabilities are set.
-> 
 ```
 {
     deviceName: "string",
@@ -87,7 +89,7 @@ mvn test
     app: "string"
 }
 ```
-The platformVersion should be a string containing the version of the iPhone Simulator being used.
+> The platformVersion should be a string containing the version of the iPhone Simulator being used.
 
 3. Only the Android Command line tools are installed (Not Android Studio), however, after installing the necessary platform tools, system installs and creating an android virtual device. Running `emulator @EmulatorName` produces a `Library Not Found` or `File or directory not found` error.
 > The version of the Android sdk tools you are using contains a bug. To overcome this, the emulator needs to be run directly from the installation directory. Run the following commands:
