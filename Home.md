@@ -42,8 +42,7 @@ Basically, you need to have appium installed along with appium-doctor. I won't g
 
 Those links should be enough to give you all the information you need about appium, appium-doctor and getting set up. Once you have everything set up remember to use appium doctor to confirm. See below how the results of your appium doctor check should look before moving on. 
 
-![Appium Doctor Screenshot](https://github.com/QualityWorksCG/Appium-Sample/.README/appium_doctor_screenshot.png)
-![](https://github.com/QualityWorksCG/Appium-Sample/blob/master/.README/appium_doctor_screenshot.png)
+![Appium Doctor Screenshot](https://github.com/QualityWorksCG/Appium-Sample/blob/master/.README/appium_doctor_screenshot.png)
 
 At this point, everything for Appium should be installed and in that process, you should've installed Apache Maven. If not take a second to install Maven.
 
