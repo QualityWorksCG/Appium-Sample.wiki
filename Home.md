@@ -78,8 +78,8 @@ mvn test
 2. Appium Desktop. It is a graphical interface for Appium 
    Server with flexible UI. It provides a UI Inspector which makes it easy to identify your app's elements and 
    perform basic interactions with them, so that you can write tests for it.
-   Download Appium Desktop -> https://github.com/appium/appium-desktop/releases/tag/v1.1.1
-   Introduction to Appium Desktop -> https://saucelabs.com/resources/webinars/an-introduction-to-appium-desktop
+* Download Appium Desktop -> https://github.com/appium/appium-desktop/releases/tag/v1.1.1
+* Introduction to Appium Desktop -> https://saucelabs.com/resources/webinars/an-introduction-to-appium-desktop
 
 3. Running Appium to test an Android App (https://www.youtube.com/watch?v=qaOwd-W5Fx4)
 
