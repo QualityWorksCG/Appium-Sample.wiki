@@ -71,3 +71,8 @@ and the execute the following command from inside the project directory.
 ```
 mvn test
 ```
+
+## Common Issues
+1. Although the app runs in the iPhone Simulator from Xcode it doesn't run when launched from appium.
+* If you haven't has yet ensure that carthage is install `brew install carthage`
+
