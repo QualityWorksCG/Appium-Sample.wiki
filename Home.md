@@ -101,3 +101,6 @@ emulator @EmulatorName
 4. When using the IntelliJ IDE to write your test. The run button is disabled.
 > Right click on the `{ProjectName}/src/test/java` folder and select run all. 
 > Additionally, if you wish to run a single test, this can be done by right clicking on the function signature of the test and selecting run {TestName}
+
+5. Since Appium requires an app file, how do I test an iOS app that I downloaded from the internet.
+> With the project open in Xcode, go to `Product-> BuildFor` and choose `Testing`. A `.app` file will be generated under the `Products` folder of the application. Selecting this file will reveal it's full path in the right hand panel of Xcode. This can be provided to Appium as the value of the `app` parameter.
