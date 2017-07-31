@@ -65,7 +65,7 @@ To run the sample tests you first need to set the following environment variable
 - https://www.howtogeek.com/51807/how-to-create-and-use-global-system-environment-variables/ (Even though it's an outdated version of Windows in the Screenshots, the process is the same)
 - https://www.cyberciti.biz/faq/set-environment-variable-unix/ (Unix and Linux Environments)
 
-and the execute the following command from inside the project directory.
+and then execute the following command from inside the project directory.
 
 
 ```
