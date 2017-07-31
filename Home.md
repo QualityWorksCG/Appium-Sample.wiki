@@ -97,3 +97,7 @@ brew install carthage
 cd $ANDROID_SDK_ROOT/emulator (or your equivalent ANDROID_HOME directory)
 emulator @EmulatorName
 ```
+
+4. When using the IntelliJ IDE to write your test. The run button is disabled.
+> Right click on the `{ProjectName}/src/test/java` folder and select run all. 
+> Additionally, if you wish to run a single test, this can be done by right clicking on the function signature of the test and selecting run {TestName}
