@@ -72,6 +72,19 @@ and then execute the following command from inside the project directory.
 mvn test
 ```
 
+## Helpful Resources to get started
+1. Android Studio(https://developer.android.com/studio/index.html)
+
+2. Appium Desktop. It is a graphical interface for Appium 
+   Server with flexible UI. It provides a UI Inspector which makes it easy to identify your app's elements and 
+   perform basic interactions with them, so that you can write tests for it.
+   Download Appium Desktop -> https://github.com/appium/appium-desktop/releases/tag/v1.1.1
+   Introduction to Appium Desktop -> https://saucelabs.com/resources/webinars/an-introduction-to-appium-desktop
+
+3. Running Appium to test an Android App (https://www.youtube.com/watch?v=qaOwd-W5Fx4)
+
+4. Running Appium to test an iOS App (https://www.youtube.com/watch?v=meU4TzI3KNM)
+
 ## Common Issues
 1. Although the app runs in the iPhone Simulator from Xcode it doesn't run when launched from appium.
 > Make sure that Carthage is installed.
