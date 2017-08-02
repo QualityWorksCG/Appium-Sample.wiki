@@ -1,4 +1,3 @@
-## Common Issues & How to Overcome Them
 
 1. Although the app runs in the iPhone Simulator from Xcode it doesn't run when launched from appium.
 > Make sure that Carthage is installed.
